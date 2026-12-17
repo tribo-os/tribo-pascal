@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="24" y1="22" x2="104" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="grass" x1="16" y1="86" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <!-- Card base -->
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#bg)" stroke="#334155" stroke-width="2"/>
+  <!-- Gramado / Terreno isométrico -->
+  <polygon points="64,110 16,86 64,62 112,86" fill="url(#grass)" opacity="0.92"/>
+  <!-- Piscina no jardim -->
+  <polygon points="88,92 74,85 88,78 102,85" fill="#38bdf8" stroke="#bae6fd" stroke-width="1.5"/>
+  <!-- Parede esquerda da casa -->
+  <polygon points="32,80 64,96 64,58 32,42" fill="#e2e8f0"/>
+  <!-- Parede direita da casa -->
+  <polygon points="64,96 92,82 92,46 64,58" fill="#cbd5e1"/>
+  <!-- Telhado moderno -->
+  <polygon points="64,22 24,42 64,62 100,44" fill="url(#roof)"/>
+  <!-- Janelas iluminadas -->
+  <polygon points="40,56 54,63 54,75 40,68" fill="#0ea5e9" stroke="#0f172a" stroke-width="1.5"/>
+  <polygon points="72,62 84,56 84,68 72,74" fill="#fbbf24" stroke="#0f172a" stroke-width="1.5"/>
+  <!-- Porta -->
+  <polygon points="72,86 80,82 80,71 72,75" fill="#334155"/>
+  <!-- Árvore no jardim -->
+  <rect x="26" y="75" width="4" height="10" rx="1" fill="#92400e"/>
+  <circle cx="28" cy="70" r="8" fill="#10b981"/>
+  <circle cx="25" cy="68" r="5" fill="#34d399"/>
+</svg>
